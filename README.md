@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Adithya Vardhan , a final-year B.Tech student in dept of AI & DS at KL University<br>I'm currently learning  AI and Cloud.
+Hi, I'm Adithya Vardhan , a Recent B.Tech Graduate in dept of AI & DS at KL University<br>I'm currently learning  AI and Cloud.
 
 
 ## 🌐 Socials:
